@@ -1,0 +1,29 @@
+# ============================================================
+# Face Recognition System — Requirements
+# Compatible with Python 3.10 on Apple Silicon (arm64) Macs
+# ============================================================
+
+# Core Computer Vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Face Recognition Engine
+deepface>=0.0.89
+
+# Deep Learning Backend (Apple Silicon specific)
+# Install tensorflow-macos BEFORE tensorflow-metal
+tensorflow-macos>=2.13.0
+tensorflow-metal>=1.1.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Progress Bars (used during batch registration)
+tqdm>=4.66.0
+
+# Utilities
+pandas>=2.0.0
+
+# Optional: API Layer (uncomment if needed)
+# flask>=3.0.0
+# flask-cors>=4.0.0
